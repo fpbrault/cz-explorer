@@ -1,0 +1,15 @@
+{
+	"redirects": [
+		{
+			"source": "/lab",
+			"destination": "https://cosmo.purraudio.dev",
+			"permanent": false
+		}
+	],
+	"rewrites": [
+		{
+			"source": "/((?!api/.*).*)",
+			"destination": "/index.html"
+		}
+	]
+}
